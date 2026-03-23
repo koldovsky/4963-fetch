@@ -1,0 +1,22 @@
+.product-carousel {
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  align-items: center;
+  gap: 20px;
+  min-height: 200px;
+
+  .product-carousel__items {
+    display: flex;
+    gap: 20px;
+    min-height: 150px;
+    width: 100%;
+    align-items: center; /* контейнер з елементами */
+    justify-content: center;
+    align-items: center;
+
+    img {
+      min-width: 150px;
+      min-height: 150px;
+    }
+  }
+}

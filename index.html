@@ -12,6 +12,7 @@
       integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC"
       crossorigin="anonymous"
     ></script>
+    <script src="js/index.js" type="module"></script>
   </head>
 
   <body>
@@ -21,6 +22,11 @@
       data-hx-get="global.header.partial.html"
     ></header>
     <main>
+      <section
+        data-hx-trigger="load"
+        data-hx-swap="outerHTML"
+        data-hx-get="index.product-carousel.partial.html"
+      ></section>
       <section
         data-hx-trigger="load"
         data-hx-swap="outerHTML"
